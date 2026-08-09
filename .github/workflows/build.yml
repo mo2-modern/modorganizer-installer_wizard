@@ -24,7 +24,7 @@ jobs:
       - name: Configure Installer Wizard Plugin build
         shell: pwsh
         run: |
-          cmake --preset vs2022-windows "-DCMAKE_INSTALL_PREFIX=install" "-DVCPKG_MANIFEST_FEATURES=standalone"
+          cmake --preset vs2026-windows "-DCMAKE_INSTALL_PREFIX=install" "-DVCPKG_MANIFEST_FEATURES=standalone"
 
       - name: Build Installer Wizard Plugin
         run: cmake --build vsbuild --config RelWithDebInfo
