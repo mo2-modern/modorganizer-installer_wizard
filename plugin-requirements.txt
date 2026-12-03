@@ -1,1 +1,2 @@
-bain-wizard-interpreter==1.0.4
+bain-wizard-interpreter @ git+https://github.com/mo2-modern/bain-wizard-interpreter@5e2b5428c63da2f419a7637cc44d7ccc9158bf0f
+chardet==7.7.0
